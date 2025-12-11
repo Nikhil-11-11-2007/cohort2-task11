@@ -1,15 +1,16 @@
-*{
+* {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
-html,body{
+html,
+body {
     height: 100%;
     width: 100%;
 }
 
-main{
+main {
     height: 100%;
     width: 100%;
     background-color: #381708;
@@ -17,12 +18,12 @@ main{
     grid-template-columns: 40% 1fr 1fr 1fr;
     grid-template-rows: 1fr 1fr;
     grid-template-areas: "aside header header header"
-                         "aside div1 div2 div3";
+        "aside div1 div2 div3";
     grid-gap: 1vw;
     padding: 1vw;
 }
 
-header{
+header {
     background-image: url(https://i.pinimg.com/1200x/ba/75/2f/ba752f8e121e064a192382752c5b8692.jpg);
     background-size: cover;
     background-position: 0 -2vw;
@@ -30,7 +31,7 @@ header{
     border-radius: 1vw;
 }
 
-aside{
+aside {
     background-image: url(https://i.pinimg.com/1200x/60/4c/52/604c5202f2fa50e275f2af837626c0eb.jpg);
     background-size: cover;
     background-position-y: -7vh;
@@ -39,23 +40,207 @@ aside{
 }
 
 
-.div1{
+.div1 {
     background-image: url(https://i.pinimg.com/1200x/72/ed/93/72ed934a81ebb30cfabb9450a9013fdb.jpg);
     background-size: cover;
     grid-area: div1;
     border-radius: 1vw;
 }
 
-.div2{
+.div2 {
     background-image: url(https://i.pinimg.com/736x/fb/8e/00/fb8e00dcafa99439597e28324e0f3e96.jpg);
     background-size: cover;
     grid-area: div2;
     border-radius: 1vw;
 }
 
-.div3{
+.div3 {
     background-image: url(https://i.pinimg.com/736x/85/06/18/850618543e83b573ffa566c1019412d0.jpg);
     background-size: cover;
     grid-area: div3;
     border-radius: 1vw;
+}
+
+.page1 {
+    height: 100Vh;
+    width: 100%;
+    background-image: url(https://i.pinimg.com/736x/4b/5d/a9/4b5da9d9331e6c50341c55a2e3bcb2bf.jpg);
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    overflow: hidden;
+    
+
+    .window{
+        height: 70vh;
+        width: 40vw;
+        background-color: #e2e2e2;
+        position: absolute;
+        margin-top: 20vh;
+        transition: all .3s ease;
+        scale: 0;
+        left: 30%;
+        border-radius: 1vw;
+        padding: 2vw;
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr 1fr;
+        grid-template-rows: 1fr 1fr 1fr 1fr;
+
+        .elms {
+            height: 12vh;
+            width: 3vw;
+            cursor: pointer;
+
+            .image {
+                height: 55%;
+                width: 100%;
+
+                img {
+                    height: 100%;
+                    width: 100%;
+                    object-fit: cover;
+                }
+            }
+
+
+            h4 {
+                font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+                color: #222;
+                margin-top: 1vh;
+                font-weight: 400;
+                font-size: .8vw;
+                text-align: center;
+            }
+        }
+
+        .elms:hover {
+            background-color: #99989841;
+            height: 11vh;
+        }
+    }
+    .contexts {
+        position: absolute;
+        background-color: #fff;
+        width: 12vw;
+        display: none;
+        box-shadow: .4vw .4vw 20px #00000066;
+        list-style: none;
+        border-radius: .5vw;
+        padding: .5vw 0;
+        z-index: 9999;
+    }
+
+    .contexts li {
+        padding: .7vw 1vw;
+        font-family: Arial, sans-serif;
+        font-size: 1vw; 
+        cursor: pointer;
+    }
+
+    .contexts li:hover {
+        background: #e9e9e9;
+    }
+
+    .left {
+        height: 80%;
+        width: 20%;
+        padding: 2vw;
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+        grid-template-rows: 1fr 1fr 1fr 1fr;
+
+        .elms {
+            height: 12vh;
+            width: 3vw;
+            cursor: pointer;
+
+            .image {
+                height: 55%;
+                width: 100%;
+
+                img {
+                    height: 100%;
+                    width: 100%;
+                    object-fit: cover;
+                }
+            }
+
+
+            h4 {
+                font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+                color: whitesmoke;
+                margin-top: 1vh;
+                font-weight: 400;
+                font-size: .8vw;
+                text-align: center;
+            }
+        }
+
+        .elms:hover {
+            background-color: #99989841;
+            height: 11vh;
+        }
+    }
+
+    .bottom {
+        height: 8%;
+        width: 100%;
+        background: #e5d6cc;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+
+        .btom-left {
+            height: 90%;
+            width: 6vw;
+
+            img {
+                height: 100%;
+                width: 100%;
+            }
+        }
+
+        .center {
+            height: 7vh;
+            width: 27vw;
+            display: flex;
+            align-items: center;
+            gap: 1vw;
+        }
+
+        .elm {
+            height: 1.7vw;
+            width: 1.7vw;
+
+            img {
+                height: 100%;
+                width: 100%;
+            }
+        }
+
+        .center input {
+            height: 4.5vh;
+            font-size: 1vw;
+            width: 14vw;
+            border-radius: 2vw;
+            padding-left: 2vw;
+            border: 1px solid #dadada;
+            background-image: url("https://www.freeiconspng.com/uploads/search-icon-png-5.png");
+            background-size: 1.2vw;
+            background-repeat: no-repeat;
+            background-position: .5vw center;
+        }
+
+        .right {
+            display: flex;
+            gap: 1vw;
+            padding: 2vw;
+
+            i{
+                font-size: 1.2vw;
+            }
+        }
+    }
 }
